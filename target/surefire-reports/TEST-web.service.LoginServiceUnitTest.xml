@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="web.service.LoginServiceUnitTest" time="0.001" tests="15" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="webdriver.chrome.driver" value="C:/Users/Amelia/Downloads/chromedriver_148/chromedriver-win64/chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1\target\test-classes;C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1\target\classes;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-server\8.0.0.M3\jetty-server-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\mortbay\jetty\servlet-api\3.0.20100224\servlet-api-3.0.20100224.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-continuation\8.0.0.M3\jetty-continuation-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-http\8.0.0.M3\jetty-http-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-io\8.0.0.M3\jetty-io-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-util\8.0.0.M3\jetty-util-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-servlet\8.0.0.M3\jetty-servlet-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-security\8.0.0.M3\jetty-security-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Amelia\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-java\3.141.59\selenium-java-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-api\3.141.59\selenium-api-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\3.141.59\selenium-chrome-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\3.141.59\selenium-edge-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\3.141.59\selenium-firefox-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\3.141.59\selenium-ie-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-opera-driver\3.141.59\selenium-opera-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\3.141.59\selenium-remote-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\3.141.59\selenium-safari-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-support\3.141.59\selenium-support-3.141.59.jar;C:\Users\Amelia\.m2\repository\net\bytebuddy\byte-buddy\1.8.15\byte-buddy-1.8.15.jar;C:\Users\Amelia\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Amelia\.m2\repository\com\google\guava\guava\25.0-jre\guava-25.0-jre.jar;C:\Users\Amelia\.m2\repository\com\google\code\findbugs\jsr305\1.3.9\jsr305-1.3.9.jar;C:\Users\Amelia\.m2\repository\org\checkerframework\checker-compat-qual\2.0.0\checker-compat-qual-2.0.0.jar;C:\Users\Amelia\.m2\repository\com\google\errorprone\error_prone_annotations\2.1.3\error_prone_annotations-2.1.3.jar;C:\Users\Amelia\.m2\repository\com\google\j2objc\j2objc-annotations\1.1\j2objc-annotations-1.1.jar;C:\Users\Amelia\.m2\repository\org\codehaus\mojo\animal-sniffer-annotations\1.14\animal-sniffer-annotations-1.14.jar;C:\Users\Amelia\.m2\repository\com\squareup\okhttp3\okhttp\3.11.0\okhttp-3.11.0.jar;C:\Users\Amelia\.m2\repository\com\squareup\okio\okio\1.14.0\okio-1.14.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Australia/Brisbane"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="AU"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.8.7-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Amelia\AppData\Local\Temp\surefire8113415982073855215\surefirebooter-20260519133250541_3.jar C:\Users\Amelia\AppData\Local\Temp\surefire8113415982073855215 2026-05-19T13-32-50_003-jvmRun1 surefire-20260519133250541_1tmp surefire_0-20260519133250541_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1\target\test-classes;C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1\target\classes;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-server\8.0.0.M3\jetty-server-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\mortbay\jetty\servlet-api\3.0.20100224\servlet-api-3.0.20100224.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-continuation\8.0.0.M3\jetty-continuation-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-http\8.0.0.M3\jetty-http-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-io\8.0.0.M3\jetty-io-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-util\8.0.0.M3\jetty-util-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-servlet\8.0.0.M3\jetty-servlet-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\org\eclipse\jetty\jetty-security\8.0.0.M3\jetty-security-8.0.0.M3.jar;C:\Users\Amelia\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Amelia\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-java\3.141.59\selenium-java-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-api\3.141.59\selenium-api-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\3.141.59\selenium-chrome-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\3.141.59\selenium-edge-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\3.141.59\selenium-firefox-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\3.141.59\selenium-ie-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-opera-driver\3.141.59\selenium-opera-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\3.141.59\selenium-remote-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\3.141.59\selenium-safari-driver-3.141.59.jar;C:\Users\Amelia\.m2\repository\org\seleniumhq\selenium\selenium-support\3.141.59\selenium-support-3.141.59.jar;C:\Users\Amelia\.m2\repository\net\bytebuddy\byte-buddy\1.8.15\byte-buddy-1.8.15.jar;C:\Users\Amelia\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Amelia\.m2\repository\com\google\guava\guava\25.0-jre\guava-25.0-jre.jar;C:\Users\Amelia\.m2\repository\com\google\code\findbugs\jsr305\1.3.9\jsr305-1.3.9.jar;C:\Users\Amelia\.m2\repository\org\checkerframework\checker-compat-qual\2.0.0\checker-compat-qual-2.0.0.jar;C:\Users\Amelia\.m2\repository\com\google\errorprone\error_prone_annotations\2.1.3\error_prone_annotations-2.1.3.jar;C:\Users\Amelia\.m2\repository\com\google\j2objc\j2objc-annotations\1.1\j2objc-annotations-1.1.jar;C:\Users\Amelia\.m2\repository\org\codehaus\mojo\animal-sniffer-annotations\1.14\animal-sniffer-annotations-1.14.jar;C:\Users\Amelia\.m2\repository\com\squareup\okhttp3\okhttp\3.11.0\okhttp-3.11.0.jar;C:\Users\Amelia\.m2\repository\com\squareup\okio\okio\1.14.0\okio-1.14.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Amelia"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-07-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.8.7-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Amelia\AppData\Local\Temp\surefire8113415982073855215\surefirebooter-20260519133250541_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.8+7"/>
+    <property name="user.name" value="Amelia"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.8+7"/>
+    <property name="localRepository" value="C:\Users\Amelia\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Amelia\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.8"/>
+    <property name="user.dir" value="C:\Users\Amelia\Documents\code\SIT333\task7_1P\webservice1"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.8.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Microsoft MPI\Bin\;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Python313\Scripts\;C:\Python313\;C:\Program Files\Eclipse Adoptium\jdk-17.0.8.7-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\mingw-w64\mingw32\bin;C:\Program Files\PuTTY\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\PostgreSQL\14\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\MinGW\bin;C:\Users\Amelia\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\Amelia\AppData\Local\Programs\Python\Python312\;C:\msys64\home\Amelia\.splashkit;C:\msys64\home\Amelia\.splashkit\lib\win64;C:\msys64\home\Amelia\.splashkit\lib;C:\Windows\System32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Users\Amelia\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Amelia\AppData\Local\Microsoft\WindowsApps;C:\Users\Amelia\.dotnet\tools;C:\Users\Amelia\AppData\Local\Programs\MiKTeX\miktex\bin\x64\;C:\Users\Amelia\AppData\Local\Pandoc\;C:\Users\Amelia\AppData\Local\Programs\Azure Data Studio\bin;C:\Users\Amelia\AppData\Roaming\npm;C:\Program Files\MikTeX\miktex\bin\x64\;C:\Program Files\Apachemaven\apache-maven-3.9.16\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.8+7"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testwrongusername" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testnulluser" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testwrongdob" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testcorrectcreds" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testinvaliddatedob" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testemptypassword" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testwrongdobtooyoung" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testcapsusername" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testwrongpassword" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testnulldob" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testcapspassword" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testemptyuser" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testwrongdobfuturedate" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testemptydob" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+  <testcase name="testnullpassword" classname="web.service.LoginServiceUnitTest" time="0.0"/>
+</testsuite>
